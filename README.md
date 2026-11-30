@@ -129,6 +129,8 @@ Here's a selection of projects that I have worked on over the years, grouped by 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tshenolo&show_icons=true&locale=en" alt="tshenolo" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tshenolo&" alt="tshenolo" /></p>
+
+[![tshenolo](https://gh-stats.com/api/tshenolo)](https://gh-stats.com)
  
 </details>
 
